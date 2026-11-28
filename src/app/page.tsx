@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState } from "react";
@@ -16,52 +17,36 @@ import { Footer } from "@/components/Portfolio/Footer";
 
 export default function HomePage() {
   const [loadedFrames, setLoadedFrames] = useState(0);
-  const totalFrames = 180;
+  const totalFrames = 62;
 
   return (
     <>
-      {/* 2K Cinematic Sequence Preloader */}
       <Preloader loaded={loadedFrames} total={totalFrames} />
 
-      {/* Scrollytelling 500vh Sticky Canvas & Dual Parallax Overlay */}
       <ScrollyCanvas
         totalFrames={totalFrames}
         onLoadingProgress={(loaded) => {
-          if (loaded <= 7) setLoadedFrames(loaded);
+          setLoadedFrames(loaded);
         }}
       >
         <Overlay />
       </ScrollyCanvas>
 
-      {/* Profile introduction */}
       <Philosophy />
-
-      {/* Verified skills and interests */}
       <Capabilities />
-
-      {/* Project catalog */}
       <Projects />
-
-      {/* Verified certificates and achievements */}
       <Certifications />
 
-      {/* Adapted profile focus comparison, retaining the draggable interaction */}
       <div>
         <ColorGradeSlider />
       </div>
 
-      {/* Signature Module 2: Interactive Developer Terminal */}
       <div>
         <DeveloperTerminal />
       </div>
 
-      {/* Education and internship placeholder */}
       <Experience />
-
-      {/* Closing section */}
       <Contact />
-
-      {/* Footer */}
       <Footer />
     </>
   );
