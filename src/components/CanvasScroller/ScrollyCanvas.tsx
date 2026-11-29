@@ -208,7 +208,10 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
     const getFramePath = (index: number) => {
       const padded = String(index + 1).padStart(3, "0");
       const extension = index < 2 ? "jpg" : "webp";
-      return `/sequence/frame_${padded}.${extension}`;
+      const basePath = window.location.pathname.startsWith("/Nikita-portfolio")
+        ? "/Nikita-portfolio"
+        : "";
+      return `${basePath}/sequence/frame_${padded}.${extension}`;
     };
 
     const pumpQueue = () => {
