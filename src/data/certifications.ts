@@ -58,11 +58,6 @@ export const CERTIFICATIONS: Certification[] = [
   },
 ];
 
-export const getCertificationAssetPath = (filename: string) => {
-  const basePath =
-    typeof window !== "undefined" &&
-    window.location.pathname.startsWith("/Nikita-portfolio")
-      ? "/Nikita-portfolio"
-      : "";
-  return `${basePath}/Certificates/${encodeURIComponent(filename).replace(/%2C/gi, ",")}`;
-};
+// GitHub Pages is deployed under the repository base path configured in next.config.mjs.
+export const getCertificationAssetPath = (filename: string) =>
+  `/Nikita-portfolio/Certificates/${encodeURIComponent(filename).replace(/%2C/gi, ",")}`;
