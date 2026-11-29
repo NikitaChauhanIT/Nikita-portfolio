@@ -2,9 +2,8 @@
 
 import React, { FormEvent, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight, Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
-import { RESUME_FILENAME, RESUME_PATH } from "@/lib/site";
 
 interface ContactErrors {
   name?: string;
@@ -191,10 +190,6 @@ export const Contact: React.FC = () => {
           <a href="#projects" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-brand-light/20 px-6 py-3 text-sm font-semibold text-[#CBD5E1] transition-colors hover:border-brand-bright/50 hover:text-[#F8FAFC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-light">
             Explore Projects
             <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-          </a>
-          <a href={RESUME_PATH} download={RESUME_FILENAME} className="inline-flex min-h-12 items-center gap-2 rounded-full border border-brand-bright/30 bg-brand-orange/10 px-6 py-3 text-sm font-semibold text-brand-bright transition-colors hover:bg-brand-orange hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-light">
-            <Download aria-hidden="true" className="h-4 w-4" />
-            Download Resume
           </a>
         </div>
       </div>
