@@ -83,7 +83,7 @@ interface ScrollyCanvasProps {
 }
 
 export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
-  totalFrames = 62,
+  totalFrames = 180,
   onProgressUpdate,
   onLoadingProgress,
   children,
@@ -205,16 +205,24 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
     let queue: number[] = [];
     let active = true;
 
-    const getFramePath = (index: number) => {
+    const getFramePaths = (index: number) => {
       const padded = String(index + 1).padStart(3, "0");
-      const jpgOnlyFrames = new Set([31, 32, 33, 34, 36, 38, 40, 42, 44, 46, 49, 51, 52, 54, 56, 58, 60, 62]);
-      const frameNumber = index + 1;
-      const extension =
-        frameNumber <= 2 || jpgOnlyFrames.has(frameNumber) ? "jpg" : "webp";
       const basePath = window.location.pathname.startsWith("/Nikita-portfolio")
         ? "/Nikita-portfolio"
         : "";
-      return `${basePath}/sequence/frame_${padded}.${extension}`;
+      // Frame files in the repository use mixed extensions (.webp, .jpg and .png).
+      // Try each supported format so every numbered frame can load without a brittle map.
+      return ["webp", "jpg", "png"].map(
+        (extension) => `${basePath}/sequence/frame_${padded}.${extension}`
+      );
+    };
+
+    const loadFrame = async (index: number) => {
+      for (const src of getFramePaths(index)) {
+        const image = await loadImageOnce(src);
+        if (image) return image;
+      }
+      return null;
     };
 
     const pumpQueue = () => {
@@ -225,7 +233,7 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
         frameStatusRef.current[index] = "loading";
         inFlightCount++;
 
-        loadImageOnce(getFramePath(index)).then((img) => {
+        loadFrame(index).then((img) => {
           if (!active) return;
           inFlightCount--;
           settledCounter++;
