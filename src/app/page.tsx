@@ -17,7 +17,7 @@ import { Footer } from "@/components/Portfolio/Footer";
 
 export default function HomePage() {
   const [loadedFrames, setLoadedFrames] = useState(0);
-  const totalFrames = 62;
+  const totalFrames = 180;
 
   return (
     <>
