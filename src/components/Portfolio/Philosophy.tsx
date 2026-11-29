@@ -79,7 +79,7 @@ export const Philosophy: React.FC = () => {
             />
             <div className="relative h-full w-full overflow-hidden rounded-[1.25rem] border border-brand-light/20 bg-[#0A1224] shadow-[0_28px_90px_-38px_rgba(59,130,246,0.55)]">
               <Image
-                src="/images/Profile.png"
+                src="/Nikita-portfolio/images/Profile.png"
                 alt="Portrait of Nikita Chauhan"
                 fill
                 sizes="(max-width: 768px) 280px, (max-width: 1024px) 280px, 340px"
