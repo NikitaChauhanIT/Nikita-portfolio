@@ -104,7 +104,7 @@ export const Overlay: React.FC<OverlayProps> = ({ scrollYProgress: propScroll })
             <div aria-hidden="true" className="absolute -inset-4 rounded-[2rem] border border-brand-light/10 bg-brand-orange/5 blur-sm" />
             <div className="relative h-full w-full overflow-hidden rounded-[1.5rem] border border-brand-light/20 bg-[#0A1224] shadow-[0_30px_90px_-35px_rgba(59,130,246,0.55)]">
               <Image
-                src="/images/Profile.png"
+                src="/Nikita-portfolio/images/Profile.png"
                 alt="Portrait of Nikita Chauhan"
                 fill
                 priority
