@@ -207,7 +207,10 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
 
     const getFramePath = (index: number) => {
       const padded = String(index + 1).padStart(3, "0");
-      const extension = index < 2 ? "jpg" : "webp";
+      const jpgOnlyFrames = new Set([31, 32, 33, 34, 36, 38, 40, 42, 44, 46, 49, 51, 52, 54, 56, 58, 60, 62]);
+      const frameNumber = index + 1;
+      const extension =
+        frameNumber <= 2 || jpgOnlyFrames.has(frameNumber) ? "jpg" : "webp";
       const basePath = window.location.pathname.startsWith("/Nikita-portfolio")
         ? "/Nikita-portfolio"
         : "";
