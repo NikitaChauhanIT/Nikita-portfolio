@@ -61,6 +61,7 @@ export const PORTFOLIO_DATA = {
     { id: "smart-attendance", type: "code", title: "Smart Attendance System", category: "Attendance · QR Code", year: "", client: "", description: "QR code-based attendance system.", longDescription: "Smart Attendance System using QR Code.", metrics: [], tags: ["QR Code"], accentColor: "#22d3ee", featured: true },
     { id: "hardware-shop", type: "code", title: "Hardware Shop Management System", category: "Management System", year: "", client: "", description: "Project details to be added.", longDescription: "Project description and implementation details to be added.", metrics: [], tags: [], accentColor: "#a78bfa", featured: true },
     { id: "careerpilot-ai", type: "code", title: "CareerPilot AI", category: "AI Project", year: "", client: "", description: "Project details to be added.", longDescription: "Project description and implementation details to be added.", metrics: [], tags: [], accentColor: "#22d3ee", featured: true },
+    { id: "campusconnect", type: "code", title: "CampusConnect", category: "Student Portal · Flask", year: "", client: "", description: "A Flask and SQLite student portal with separate student and admin views.", longDescription: "CampusConnect is a student portal built with Flask and SQLite. It includes separate student and admin views, password hashing, and server-side validation.", metrics: [], tags: ["Python", "Flask", "SQLite", "Authentication", "Server-side Validation"], accentColor: "#a78bfa", featured: true },
     { id: "todo-list", type: "code", title: "Todo List", category: "Project", year: "", client: "", description: "Project details to be added.", longDescription: "Project description and implementation details to be added.", metrics: [], tags: [], accentColor: "#a78bfa", featured: false },
     { id: "number-game", type: "code", title: "Number Guessing Game", category: "Project", year: "", client: "", description: "Project details to be added.", longDescription: "Project description and implementation details to be added.", metrics: [], tags: [], accentColor: "#22d3ee", featured: false },
     { id: "library-catalog", type: "code", title: "Library Book Catalog", category: "Project", year: "", client: "", description: "Project details to be added.", longDescription: "Project description and implementation details to be added.", metrics: [], tags: [], accentColor: "#a78bfa", featured: false },
@@ -77,7 +78,7 @@ export const PORTFOLIO_DATA = {
     { cmd: "whoami", output: "Nikita Chauhan — Python Developer & AI/ML Enthusiast." },
     { cmd: "skills", output: "Python Development\nAI/ML Enthusiast" },
     { cmd: "education", output: "B.Tech Information Technology Student\nDiploma in Information Technology" },
-    { cmd: "projects", output: "Seven project titles are listed. Descriptions, technologies, dates, outcomes, and links are pending verification." },
+    { cmd: "projects", output: "CampusConnect, Smart Attendance System, Hardware Shop Management System, CareerPilot AI, and learning projects." },
   ],
   capabilities: [
     { title: "Python", type: "code" as const, subtitle: "Python Developer", skills: [{ name: "Python", note: "Python Developer" }] },
@@ -93,6 +94,6 @@ export const PORTFOLIO_DATA = {
   contact: {
     email: "nikuchauhan28@gmail.com",
     linkedin: "https://www.linkedin.com/in/nikita-chauhan-it/",
-    github: "https://github.com/pinkf0179-sketch/pinkf0179-sketch",
+    github: "https://github.com/NikitaChauhanIT",
   },
 };
