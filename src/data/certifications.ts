@@ -58,5 +58,11 @@ export const CERTIFICATIONS: Certification[] = [
   },
 ];
 
-export const getCertificationAssetPath = (filename: string) =>
-  `/Certificates/${encodeURIComponent(filename).replace(/%2C/gi, ",")}`;
+export const getCertificationAssetPath = (filename: string) => {
+  const basePath =
+    typeof window !== "undefined" &&
+    window.location.pathname.startsWith("/Nikita-portfolio")
+      ? "/Nikita-portfolio"
+      : "";
+  return `${basePath}/Certificates/${encodeURIComponent(filename).replace(/%2C/gi, ",")}`;
+};
