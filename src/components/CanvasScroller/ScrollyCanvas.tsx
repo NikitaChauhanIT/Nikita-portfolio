@@ -8,7 +8,7 @@ const MAX_CONCURRENT_FRAME_LOADS = 3;
 const MAX_MOBILE_CANVAS_PIXELS = 4_000_000;
 const MAX_DESKTOP_CANVAS_PIXELS = 8_000_000;
 
-type FrameStatus = "idle" | "queued" | "loading" | "loaded" | "failed";
+ type FrameStatus = "idle" | "queued" | "loading" | "loaded" | "failed";
 
 const frameImageCache = new Map<string, Promise<HTMLImageElement | null>>();
 
@@ -83,7 +83,7 @@ interface ScrollyCanvasProps {
 }
 
 export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
-  totalFrames = 180,
+  totalFrames = 62,
   onProgressUpdate,
   onLoadingProgress,
   children,
