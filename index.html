@@ -1,54 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Nikita Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b16">
+    <title>Nikita Chauhan | Developer Portfolio</title>
+    <meta name="description" content="Nikita Chauhan — Information Technology student, Python Developer and AI/ML enthusiast.">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <header class="hero" id="home">
+        <nav class="nav">
+            <a class="brand" href="#home">NC<span>.</span></a>
+            <a class="nav-link" href="#about">Explore portfolio <span aria-hidden="true">↘</span></a>
+        </nav>
+        <div class="hero-content">
+            <p class="eyebrow">INFORMATION TECHNOLOGY STUDENT</p>
+            <h1>Hi, I'm <span>Nikita.</span></h1>
+            <p class="hero-subtitle">Python Developer <i>·</i> AI/ML Enthusiast</p>
+            <a class="primary-link" href="#about">Discover my journey <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footer"><span>PORTFOLIO 2026</span><span>SCROLL TO EXPLORE</span></div>
+    </header>
 
-<div class="container">
+    <main>
+        <section class="sequence-section" id="about" aria-label="Scroll-driven image sequence">
+            <div class="sequence-sticky">
+                <canvas id="sequenceCanvas" aria-label="Animated portfolio image sequence"></canvas>
+                <div class="sequence-overlay">
+                    <p class="eyebrow">A VISUAL JOURNEY</p>
+                    <h2>Ideas into<br><span>experiences.</span></h2>
+                    <p class="sequence-hint" id="sequenceStatus">Loading visual sequence…</p>
+                </div>
+                <div class="sequence-counter" id="sequenceCounter">01 / 62</div>
+            </div>
+        </section>
 
-    <img src="images/profile.jpg" width="180" alt="Nikita">
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="eyebrow">01 / ABOUT</p>
+                <h2>Curious by nature.<br><span>Driven by code.</span></h2>
+            </div>
+            <p class="about-copy">I am an Information Technology student passionate about Python, Java, AI, Cloud Computing, and Cyber Security. I enjoy building real-world projects and continuously improving my programming skills.</p>
+        </section>
 
-    <h1>Hi, I'm Nikita 👋</h1>
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="eyebrow">02 / CAPABILITIES</p>
+                <h2>Tools I work with.</h2>
+            </div>
+            <div class="tag-list">
+                <span>Python</span><span>Java</span><span>SQL</span><span>HTML</span><span>CSS</span><span>Machine Learning</span><span>AI</span><span>Cloud Computing</span>
+            </div>
+        </section>
 
-    <p>Information Technology Student</p>
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="eyebrow">03 / SELECTED WORK</p>
+                <h2>Things I've built.</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card"><span>01</span><h3>CampusConnect</h3><p>A campus portal project for student and admin workflows.</p></article>
+                <article class="project-card"><span>02</span><h3>CareerPilot AI</h3><p>An AI-focused career and recruitment project.</p></article>
+                <article class="project-card"><span>03</span><h3>Hardware Shop Management</h3><p>A desktop management application built with C# and SQL Server.</p></article>
+            </div>
+        </section>
 
-    <a href="resume.pdf" target="_blank">
-    <button>📄 Download Resume</button>
-    </a>
-    <a href="https://github.com/nik6068" target="_blank">
-    <button>🐙 GitHub</button>
-    </a>
-
-    <h2>Skills</h2>
-
-    <ul>
-        <li>Python</li>
-        <li>Java</li>
-        <li>SQL</li>
-        <li>HTML</li>
-        <li>CSS</li>
-    </ul>
-    <h2>About Me</h2>
-    <p>
-        I am an Information Technology student passionate about Python,
-        Java, AI, Cloud Computing, and Cyber Security. I enjoy building
-        real-world projects and continuously improving my programming skills.
-    </p>
-    <h2>Projects</h2>
-
-    <ul>
-        <li>Python Calculator</li>
-        <li>Number Guessing Game</li>
-        <li>Password Generator</li>
-        <li>To-Do List</li>
-    </ul>
-
-</div>
-
-<script src="script.js"></script>
-
+        <footer class="site-footer">
+            <div><p class="eyebrow">LET'S CONNECT</p><h2>Build something<br><span>meaningful.</span></h2></div>
+            <a class="primary-link" href="https://github.com/nik6068" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+            <p class="footer-note">© 2026 Nikita Chauhan</p>
+        </footer>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
